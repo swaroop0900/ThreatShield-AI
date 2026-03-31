@@ -1,0 +1,3561 @@
+/opt/threatdetector/venv/bin/python: can't open file '/opt/threatdetector/core/threat_detector_v3.py': [Errno 2] No such file or directory
+/opt/threatdetector/venv/bin/python: can't open file '/opt/threatdetector/core/threat_detector_v3.py': [Errno 2] No such file or directory
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+
+[93m[INFO] No existing model found. Starting training phase...[0m
+
+[96m[1m============================================================
+  PHASE 1: TRAINING - Capturing Normal Traffic Baseline
+============================================================[0m
+  Interface  : wlp45s0
+  Duration   : 120 seconds
+  Min samples: 200
+  Transit    : SKIP (only inbound/outbound to 192.168.1.15)
+  Action     : Browse the web normally during this phase
+
+[92m[AUTH] Whitelisted authenticated SSH session: 192.168.1.131[0m
+
+[91m[WARNING] Only 0 samples collected (minimum: 200). Model may be inaccurate.[0m
+[91m[ERROR] Too few samples to train. Ensure network traffic is present.[0m
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+
+[93m[INFO] No existing model found. Starting training phase...[0m
+
+[96m[1m============================================================
+  PHASE 1: TRAINING - Capturing Normal Traffic Baseline
+============================================================[0m
+  Interface  : wlp45s0
+  Duration   : 120 seconds
+  Min samples: 200
+  Transit    : SKIP (only inbound/outbound to 192.168.1.15)
+  Action     : Browse the web normally during this phase
+
+  [96m[TRAINING][0m Samples:      1 | Rate: 0.1/sec | +1 new | Remaining: 100s | Transit skipped: 2
+  [96m[TRAINING][0m Samples:      2 | Rate: 0.1/sec | +1 new | Remaining: 80s | Transit skipped: 30
+  [96m[TRAINING][0m Samples:      3 | Rate: 0.1/sec | +1 new | Remaining: 60s | Transit skipped: 39
+  [96m[TRAINING][0m Samples:      4 | Rate: 0.1/sec | +1 new | Remaining: 40s | Transit skipped: 41
+
+[91m[WARNING] Only 4 samples collected (minimum: 200). Model may be inaccurate.[0m
+[91m[ERROR] Too few samples to train. Ensure network traffic is present.[0m
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+
+[93m[INFO] No existing model found. Starting training phase...[0m
+
+[96m[1m============================================================
+  PHASE 1: TRAINING - Capturing Normal Traffic Baseline
+============================================================[0m
+  Interface  : wlp45s0
+  Duration   : 120 seconds
+  Min samples: 200
+  Transit    : SKIP (only inbound/outbound to 192.168.1.15)
+  Action     : Browse the web normally during this phase
+
+  [96m[TRAINING][0m Samples:      1 | Rate: 0.0/sec | +1 new | Remaining: 10s | Transit skipped: 54
+  [96m[TRAINING][0m Samples:    977 | Rate: 8.1/sec | +976 new | Remaining: 0s | Transit skipped: 142
+
+[95m[TRAINING] Fitting Isolation Forest with 977 samples, 100 trees...[0m
+[92m[TRAINING] Model trained successfully![0m
+[92m[MODEL] Saved to /opt/threatdetector/models/isolation_forest.pkl[0m
+  [92m[EXPORT] Training samples saved: /opt/threatdetector/tmp/training_samples.csv (977 rows)[0m
+
+[92m[COMPLETE] Training finished with 977 samples (transit skipped: 142)[0m
+
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+  [92m[NORMAL    ][0m 13:54:12 | Score: 0.457 | INBOUND  | 142.250.207.202:HTTPS:443 -> 192.168.1.15:55366 | TCP | Packets: 100 | Blocked: 0
+  [92m[NORMAL    ][0m 13:54:13 | Score: 0.462 | INBOUND  | 142.250.207.202:HTTPS:443 -> 192.168.1.15:55366 | TCP | Packets: 200 | Blocked: 0
+  [92m[NORMAL    ][0m 13:54:13 | Score: 0.460 | INBOUND  | 142.250.207.202:HTTPS:443 -> 192.168.1.15:55366 | TCP | Packets: 300 | Blocked: 0
+  [92m[NORMAL    ][0m 13:54:14 | Score: 0.461 | INBOUND  | 142.250.207.202:HTTPS:443 -> 192.168.1.15:55366 | TCP | Packets: 400 | Blocked: 0
+  [92m[NORMAL    ][0m 13:54:14 | Score: 0.463 | INBOUND  | 142.250.207.202:HTTPS:443 -> 192.168.1.15:55366 | TCP | Packets: 500 | Blocked: 0
+  [92m[NORMAL    ][0m 13:54:15 | Score: 0.462 | INBOUND  | 142.250.207.202:HTTPS:443 -> 192.168.1.15:55366 | TCP | Packets: 600 | Blocked: 0
+  [92m[NORMAL    ][0m 13:54:15 | Score: 0.499 | INBOUND  | 142.250.207.202:HTTPS:443 -> 192.168.1.15:55366 | TCP | Packets: 700 | Blocked: 0
+  [92m[NORMAL    ][0m 13:54:16 | Score: 0.424 | INBOUND  | 151.101.129.91:HTTPS:443 -> 192.168.1.15:45264 | TCP | Packets: 800 | Blocked: 0
+  [92m[NORMAL    ][0m 13:54:16 | Score: 0.446 | INBOUND  | 151.101.129.91:HTTPS:443 -> 192.168.1.15:45264 | TCP | Packets: 900 | Blocked: 0
+  [93m[1m[SUSPICIOUS][0m 13:54:16 | Score: 0.505 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 316B | 3.5pkt/s
+  [92m[NORMAL    ][0m 13:54:17 | Score: 0.441 | INBOUND  | 151.101.129.91:HTTPS:443 -> 192.168.1.15:45264 | TCP | Packets: 1000 | Blocked: 0
+  [92m[NORMAL    ][0m 13:54:17 | Score: 0.444 | INBOUND  | 151.101.129.91:HTTPS:443 -> 192.168.1.15:45264 | TCP | Packets: 1100 | Blocked: 0
+  [92m[NORMAL    ][0m 13:54:18 | Score: 0.444 | INBOUND  | 151.101.129.91:HTTPS:443 -> 192.168.1.15:45264 | TCP | Packets: 1200 | Blocked: 0
+  [93m[1m[SUSPICIOUS][0m 13:54:18 | Score: 0.501 | INBOUND  | 151.101.129.91:HTTPS:443 -> 192.168.1.15:45264 | TCP/ACK | 4386B | 163.3pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:18 | Score: 0.501 | INBOUND  | 151.101.129.91:HTTPS:443 -> 192.168.1.15:45264 | TCP/ACK | 4386B | 163.4pkt/s
+  [92m[NORMAL    ][0m 13:54:18 | Score: 0.437 | INBOUND  | 151.101.129.91:HTTPS:443 -> 192.168.1.15:45264 | TCP | Packets: 1300 | Blocked: 0
+  [93m[1m[SUSPICIOUS][0m 13:54:18 | Score: 0.501 | INBOUND  | 151.101.129.91:HTTPS:443 -> 192.168.1.15:45264 | TCP/ACK | 4386B | 165.1pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.501 | INBOUND  | 151.101.129.91:HTTPS:443 -> 192.168.1.15:45264 | TCP/ACK | 4386B | 165.9pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.501 | INBOUND  | 151.101.129.91:HTTPS:443 -> 192.168.1.15:45264 | TCP/ACK | 4386B | 166.0pkt/s
+  [92m[NORMAL    ][0m 13:54:19 | Score: 0.447 | INBOUND  | 151.101.129.91:HTTPS:443 -> 192.168.1.15:45264 | TCP | Packets: 1400 | Blocked: 0
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.507 | INBOUND  | 151.101.129.91:HTTPS:443 -> 192.168.1.15:45264 | TCP/PSH-ACK | 4386B | 166.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.504 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 338B | 1.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.504 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 1466B | 2.4pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.507 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1466B | 2.7pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.508 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 1466B | 2.9pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.509 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1466B | 3.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.509 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 1466B | 3.4pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.503 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1466B | 3.7pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.501 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 1466B | 3.9pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.506 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1466B | 4.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.504 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1442B | 4.5pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:19 | Score: 0.503 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 66B | 4.7pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:20 | Score: 0.501 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 66B | 4.1pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:20 | Score: 0.512 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 330B | 4.3pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:20 | Score: 0.503 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1466B | 4.5pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:20 | Score: 0.503 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1466B | 4.7pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:20 | Score: 0.501 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 1466B | 4.9pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:20 | Score: 0.506 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1466B | 5.1pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:20 | Score: 0.501 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 1466B | 5.4pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:20 | Score: 0.506 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1290B | 5.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:20 | Score: 0.514 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 105B | 5.8pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:20 | Score: 0.503 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 66B | 6.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:21 | Score: 0.503 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 66B | 5.8pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:21 | Score: 0.513 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 346B | 6.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:21 | Score: 0.503 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1466B | 6.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:21 | Score: 0.509 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1027B | 6.4pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:22 | Score: 0.511 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 105B | 9.9pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:22 | Score: 0.501 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 66B | 10.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:22 | Score: 0.533 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 85B | 42.5pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:22 | Score: 0.533 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 85B | 43.5pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:22 | Score: 0.544 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 1294B | 45.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:22 | Score: 0.544 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 1294B | 47.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:22 | Score: 0.542 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 1294B | 48.7pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:22 | Score: 0.546 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 1294B | 50.4pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:22 | Score: 0.538 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 321B | 52.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:22 | Score: 0.542 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 659B | 53.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:22 | Score: 0.532 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 70B | 55.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:22 | Score: 0.545 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 1294B | 56.8pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:23 | Score: 0.540 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 321B | 38.7pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:23 | Score: 0.547 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 1294B | 37.1pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:23 | Score: 0.539 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 70B | 37.7pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:23 | Score: 0.547 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 1294B | 38.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:23 | Score: 0.539 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 70B | 39.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:23 | Score: 0.538 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 166B | 40.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:23 | Score: 0.539 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:38905 | UDP/- | 72B | 23.7pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:24 | Score: 0.503 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 66B | 6.1pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:24 | Score: 0.515 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 330B | 6.3pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:24 | Score: 0.503 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1466B | 6.5pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:24 | Score: 0.508 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 153B | 6.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:24 | Score: 0.507 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 105B | 6.8pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:24 | Score: 0.501 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 66B | 7.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:25 | Score: 0.555 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 85B | 10.7pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:25 | Score: 0.557 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 1294B | 11.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:25 | Score: 0.562 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 1294B | 11.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:25 | Score: 0.562 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 1294B | 11.5pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:25 | Score: 0.561 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 1294B | 11.8pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:25 | Score: 0.562 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 1294B | 12.1pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:25 | Score: 0.563 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 1294B | 12.3pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:25 | Score: 0.561 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 717B | 12.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:25 | Score: 0.561 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 660B | 12.9pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:25 | Score: 0.562 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 166B | 13.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:25 | Score: 0.561 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 68B | 13.4pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:26 | Score: 0.501 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 1466B | 2.7pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:26 | Score: 0.508 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 1466B | 3.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:26 | Score: 0.503 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1193B | 3.4pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:26 | Score: 0.502 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 105B | 3.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.556 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 72B | 11.5pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.554 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 938B | 11.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.554 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 296B | 11.8pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.555 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 72B | 11.9pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.556 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 72B | 11.8pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.556 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 573B | 10.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.553 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 70B | 10.1pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.551 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 215B | 10.3pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.553 | INBOUND  | 142.251.157.119:HTTPS:443 -> 192.168.1.15:55494 | UDP/- | 72B | 10.5pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.523 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 1.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.508 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 327B | 5.9pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.506 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1466B | 6.3pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.506 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1466B | 6.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.506 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 1466B | 6.9pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.509 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1466B | 7.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.510 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/ACK | 1466B | 7.5pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:27 | Score: 0.505 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 149B | 7.9pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:29 | Score: 0.510 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 330B | 6.9pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:29 | Score: 0.508 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1466B | 7.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:29 | Score: 0.506 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 1058B | 7.5pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:29 | Score: 0.505 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 105B | 7.9pkt/s
+  [92m[NORMAL    ][0m 13:54:30 | Score: 0.372 | INBOUND  | 34.160.90.233:HTTPS:443 -> 192.168.1.15:40642 | TCP | Packets: 1600 | Blocked: 0
+  [93m[1m[SUSPICIOUS][0m 13:54:30 | Score: 0.542 | INBOUND  | 34.160.90.233:HTTPS:443 -> 192.168.1.15:52195 | UDP/- | 85B | 137.4pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:30 | Score: 0.547 | INBOUND  | 34.160.90.233:HTTPS:443 -> 192.168.1.15:52195 | UDP/- | 1294B | 139.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:30 | Score: 0.547 | INBOUND  | 34.160.90.233:HTTPS:443 -> 192.168.1.15:52195 | UDP/- | 1294B | 140.7pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:30 | Score: 0.542 | INBOUND  | 34.160.90.233:HTTPS:443 -> 192.168.1.15:52195 | UDP/- | 1294B | 142.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:30 | Score: 0.543 | INBOUND  | 34.160.90.233:HTTPS:443 -> 192.168.1.15:52195 | UDP/- | 588B | 143.4pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:30 | Score: 0.546 | INBOUND  | 34.160.90.233:HTTPS:443 -> 192.168.1.15:52195 | UDP/- | 614B | 143.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:30 | Score: 0.540 | INBOUND  | 34.160.90.233:HTTPS:443 -> 192.168.1.15:52195 | UDP/- | 166B | 144.7pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:30 | Score: 0.539 | INBOUND  | 34.160.90.233:HTTPS:443 -> 192.168.1.15:52195 | UDP/- | 68B | 145.7pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:30 | Score: 0.503 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 178B | 6.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:36 | Score: 0.518 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/PSH-ACK | 364B | 1.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:36 | Score: 0.513 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/PSH-ACK | 364B | 131.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:47 | Score: 0.521 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 389.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:48 | Score: 0.533 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/PSH-ACK | 364B | 1.8pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:48 | Score: 0.507 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:54682 | TCP/PSH-ACK | 282B | 2.3pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:51 | Score: 0.531 | INBOUND  | 91.189.91.96:HTTP:80 -> 192.168.1.15:57014 | TCP/SYN-ACK | 74B | 1.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:51 | Score: 0.525 | INBOUND  | 91.189.91.96:HTTP:80 -> 192.168.1.15:57014 | TCP/ACK | 66B | 220.3pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:51 | Score: 0.534 | INBOUND  | 91.189.91.96:HTTP:80 -> 192.168.1.15:57014 | TCP/PSH-ACK | 145B | 12.1pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:51 | Score: 0.532 | INBOUND  | 91.189.91.96:HTTP:80 -> 192.168.1.15:57014 | TCP/FIN-ACK | 66B | 15.1pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:51 | Score: 0.523 | INBOUND  | 91.189.91.96:HTTP:80 -> 192.168.1.15:57014 | TCP/ACK | 66B | 18.4pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:52 | Score: 0.559 | INBOUND  | 91.189.91.96:HTTP:80 -> 192.168.1.15:57014 | TCP/RST | 54B | 12.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:58 | Score: 0.523 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 1.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:59 | Score: 0.532 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/PSH-ACK | 364B | 8.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:54:59 | Score: 0.505 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:54682 | TCP/PSH-ACK | 282B | 11.0pkt/s
+  [92m[NORMAL    ][0m 13:55:00 | Score: 0.364 | INBOUND  | 34.120.208.123:HTTPS:443 -> 192.168.1.15:55000 | TCP | Packets: 1700 | Blocked: 0
+  [92m[NORMAL    ][0m 13:55:04 | Score: 0.432 | INBOUND  | 167.82.49.229:HTTPS:443 -> 192.168.1.15:41658 | TCP | Packets: 1800 | Blocked: 0
+  [93m[1m[SUSPICIOUS][0m 13:55:09 | Score: 0.523 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 1.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:55:19 | Score: 0.523 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 1.0pkt/s
+  [92m[NORMAL    ][0m 13:55:29 | Score: 0.396 | INBOUND  | 34.160.90.233:HTTPS:443 -> 192.168.1.15:40626 | TCP | Packets: 1900 | Blocked: 0
+  [93m[1m[SUSPICIOUS][0m 13:55:30 | Score: 0.525 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 276.9pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:55:30 | Score: 0.505 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 105B | 280.6pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:55:40 | Score: 0.523 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 1.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:55:50 | Score: 0.523 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 1.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:56:00 | Score: 0.523 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 1.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:56:10 | Score: 0.523 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 1.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:56:21 | Score: 0.525 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 257.2pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:56:29 | Score: 0.507 | INBOUND  | 34.111.211.209:HTTPS:443 -> 192.168.1.15:59926 | TCP/PSH-ACK | 105B | 1.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:56:31 | Score: 0.522 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 210.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:56:41 | Score: 0.523 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 1.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:56:51 | Score: 0.523 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/ACK | 66B | 1.0pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:56:54 | Score: 0.505 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:54682 | TCP/FIN-ACK | 66B | 1.1pkt/s
+  [93m[1m[SUSPICIOUS][0m 13:56:54 | Score: 0.530 | INBOUND  | 34.107.221.82:HTTP:80 -> 192.168.1.15:33318 | TCP/FIN-ACK | 66B | 1.5pkt/s
+  [92m[NORMAL    ][0m 13:57:21 | Score: 0.416 | INBOUND  | 151.101.1.91:HTTPS:443 -> 192.168.1.15:39906 | TCP | Packets: 2000 | Blocked: 0
+
+[96m[SHUTDOWN] Stopping threat detector...[0m
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 232.9 seconds
+  Total packets  : 2022
+  [92mNormal       : 1891 (93.5%)[0m
+  [93mSuspicious   : 131 (6.5%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  Transit skip   : 432
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 8.7 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 0.0 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+Traceback (most recent call last):
+  File "/opt/threatdetector/core/threat_detector.py", line 1321, in <module>
+    detector.run()
+  File "/opt/threatdetector/core/threat_detector.py", line 1250, in run
+    self.detection_phase()
+  File "/opt/threatdetector/core/threat_detector.py", line 1116, in detection_phase
+    sniff(
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1438, in sniff
+    sniffer._run(*args, **kwargs)
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/sendrecv.py", line 1283, in _run
+    sniff_sockets[_RL2(iface)(type=ETH_P_ALL, iface=iface,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 236, in __init__
+    _flush_fd(self.ins.fileno())
+  File "/opt/threatdetector/venv/lib/python3.12/site-packages/scapy/arch/linux/__init__.py", line 199, in _flush_fd
+    os.read(fd, MTU)
+OSError: [Errno 100] Network is down
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[SHUTDOWN] Stopping threat detector...[0m
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 236.6 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  Transit skip   : 10999
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[SHUTDOWN] Stopping threat detector...[0m
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 1609.3 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  Transit skip   : 241048
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+
+WARNING: Socket <scapy.arch.linux.L2ListenSocket object at 0x7c327dd17800> failed with '[Errno 100] Network is down'. It was closed.
+
+[96m[1m
+╔══════════════════════════════════════════════════════════════╗
+║        Isolation Forest Network Threat Detection            ║
+║                    POC - Mini Project                       ║
+╚══════════════════════════════════════════════════════════════╝
+[0m
+[95m[1m  >>> V3: Trainer Group Exemption Mode <<<[0m
+
+
+[96m[1m============================================================
+  NFTABLES: Verifying Persistent Firewall Rules
+============================================================[0m
+  [92m[OK][0m Table inet isolation_filter exists
+  [92m[OK][0m Set whitelisted_ips exists
+  [92m[OK][0m Set blocked_ips exists (0 IPs currently blocked)
+
+  [92m[1m[NFTABLES] Persistent rules verified![0m
+[96m[NFT] Cleanup thread started (interval=60s)[0m
+[96m[AUTH] Watching /var/log/auth.log for authenticated SSH sessions[0m
+[96m[CONFIG] Hot-reload enabled (poll every 10s)[0m
+[96m[CONFIG] Reload via: systemctl reload threat-detector-v3[0m
+[92m[MODEL] Loaded existing model from /opt/threatdetector/models/isolation_forest.pkl[0m
+
+[92m[INFO] Existing model found. Skipping training, going to detection.[0m
+[96m[1m============================================================
+  PHASE 2: DETECTION - Monitoring Live Traffic
+  MODE: ACTIVE BLOCKING (nftables) + TRAINER EXEMPTION
+============================================================[0m
+  Interface      : wlp45s0
+  Thresholds     : NORMAL < 0.5 < SUSPICIOUS < 0.7 < ATTACK
+  Protected ports: [80, 443]
+  Block duration : 30 minutes
+  Transit filter : SKIP (only process traffic to/from 192.168.1.15)
+  [93mTrainer group : DISABLED[0m
+  Running as service. Reload: systemctl reload threat-detector-v3
+
+
+[96m[1m============================================================
+  DETECTION SUMMARY (V3 - Trainer Group Exemption)
+============================================================[0m
+  Duration       : 185.4 seconds
+  Total packets  : 0
+  [92mNormal       : 0 (0.0%)[0m
+  [93mSuspicious   : 0 (0.0%)[0m
+  [91mAttack       : 0 (0.0%)[0m
+  Transit skip   : 3024
+  [91m[1mIPs blocked  : 0[0m
+  [96mTrainer exempt: 0[0m
+  Throughput     : 0.0 packets/sec
+============================================================
+
+
+  [96m[SHUTDOWN] V3 stopped. Firewall rules remain active. 0 IPs still blocked.[0m
+  [96m  Rules managed by: nftables.service[0m
+  [96m  View blocked: sudo nft list set inet isolation_filter blocked_ips[0m
+

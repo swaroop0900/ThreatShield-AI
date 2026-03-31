@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}ThreatDetector - Firewall{% endblock %}
+{% block page_title %}Security / Firewall{% endblock %}
+
+{% block content %}
+{% if nft.error %}
+<div class="alert alert-error">{{ nft.error }}</div>
+{% endif %}
+
+<!-- Named Sets -->
+{% for table_name, set_output in nft.sets.items() %}
+{% if set_output.strip() %}
+<div class="page-card" style="margin-bottom: 20px;">
+    <h2>Sets &mdash; {{ table_name }}</h2>
+    <div class="code-block"><code>{{ set_output }}</code></div>
+</div>
+{% endif %}
+{% endfor %}
+
+<!-- Full Ruleset -->
+<div class="page-card">
+    <h2>Active Ruleset</h2>
+    <p>Complete nftables ruleset currently loaded in the kernel.</p>
+    <div class="code-block"><code>{{ nft.ruleset }}</code></div>
+</div>
+{% endblock %}

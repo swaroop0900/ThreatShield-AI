@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}ThreatDetector - Help{% endblock %}
+{% block page_title %}Help{% endblock %}
+
+{% block content %}
+<div class="page-card">
+    <h2>Help</h2>
+    <div class="help-content">
+        <div class="help-section">
+            <h3>Getting Started</h3>
+            <p>Use the sidebar navigation to access different sections of the application.</p>
+        </div>
+
+        <div class="help-section">
+            <h3>Dashboard</h3>
+            <p>The main overview page showing system status and summary information.</p>
+        </div>
+
+        <div class="help-section">
+            <h3>Monitoring</h3>
+            <p>View real-time threat detection activity, anomaly scores, and packet analysis.</p>
+        </div>
+
+        <div class="help-section">
+            <h3>Settings</h3>
+            <p>Configure detection thresholds, network interface, whitelisted IPs, and other system parameters.</p>
+        </div>
+
+        <div class="help-section">
+            <h3>CLI Commands</h3>
+            <div class="code-block">
+                <code>cd /opt/threatdetector</code><br>
+                <code>sudo venv/bin/python core/threat_detector.py</code><br>
+                <code>sudo venv/bin/python core/threat_detector.py --retrain</code><br>
+                <code>sudo venv/bin/python core/threat_detector.py --resolve</code>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

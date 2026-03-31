@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+
+{% block title %}ThreatDetector - Dashboard{% endblock %}
+{% block page_title %}Dashboard{% endblock %}
+
+{% block content %}
+<!-- Row 1: Status Cards -->
+<div class="dash-grid dash-grid-4">
+    <div class="dash-card">
+        <div class="dash-card-label">Detector Status</div>
+        <div class="dash-card-value">
+            <span id="detector-status" class="status-badge status-unknown">Loading</span>
+        </div>
+    </div>
+    <div class="dash-card">
+        <div class="dash-card-label">Server Uptime</div>
+        <div class="dash-card-value" id="uptime">--</div>
+    </div>
+    <div class="dash-card">
+        <div class="dash-card-label">Model Trained</div>
+        <div class="dash-card-value" id="model-age">--</div>
+        <div class="dash-card-sub" id="model-date"></div>
+    </div>
+    <div class="dash-card">
+        <div class="dash-card-label">Blocked IPs</div>
+        <div class="dash-card-value" id="blocked-count">--</div>
+    </div>
+</div>
+
+<!-- Row 2: Graphs - Score Distribution + Score Over Time -->
+<div class="dash-grid dash-grid-2">
+    <div class="dash-card chart-card">
+        <div class="chart-title">Anomaly Score Distribution</div>
+        <canvas id="chart-score-dist"></canvas>
+    </div>
+    <div class="dash-card chart-card">
+        <div class="chart-title">Score Over Time (last 100)</div>
+        <canvas id="chart-score-time"></canvas>
+    </div>
+</div>
+
+<!-- Row 3: Graphs - Top IPs + Protocol + Hourly Rate -->
+<div class="dash-grid dash-grid-3">
+    <div class="dash-card chart-card">
+        <div class="chart-title">Top Anomalous IPs</div>
+        <canvas id="chart-top-ips"></canvas>
+    </div>
+    <div class="dash-card chart-card">
+        <div class="chart-title">Protocol Distribution</div>
+        <canvas id="chart-protocols"></canvas>
+    </div>
+    <div class="dash-card chart-card">
+        <div class="chart-title">Detections Per Hour</div>
+        <canvas id="chart-hourly"></canvas>
+    </div>
+</div>
+
+<!-- Row 4: Recent Detections -->
+<div class="dash-card-wide">
+    <div class="dash-card-header">
+        <h3>Recent Detections</h3>
+        <div class="dash-refresh-controls">
+            <span class="dash-refresh-indicator" id="refresh-indicator">Auto-refresh: 15s</span>
+            <button class="btn btn-refresh" id="refresh-btn" onclick="window.__dashRefresh && window.__dashRefresh()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="23 4 23 10 17 10"/>
+                    <path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/>
+                </svg>
+                Refresh
+            </button>
+        </div>
+    </div>
+    <div class="dash-table-wrap">
+        <table class="dash-table" id="detections-table">
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Source IP</th>
+                    <th>Dest IP</th>
+                    <th>Dest Port</th>
+                    <th>Protocol</th>
+                    <th>Score</th>
+                    <th>Classification</th>
+                </tr>
+            </thead>
+            <tbody id="detections-body">
+                <tr><td colspan="7" class="dash-table-empty">Loading...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/dashboard.js') }}?v=3"></script>
+{% endblock %}

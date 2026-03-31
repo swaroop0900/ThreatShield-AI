@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+
+{% block title %}ThreatDetector - System Resources{% endblock %}
+{% block page_title %}Monitoring / System Resources{% endblock %}
+
+{% block content %}
+<!-- CPU -->
+<div class="page-card" style="margin-bottom: 20px;">
+    <div class="dash-card-header">
+        <h2>CPU</h2>
+        <div class="dash-refresh-controls">
+            <span class="dash-refresh-indicator" id="refresh-indicator">Auto-refresh: 10s</span>
+            <button class="btn btn-refresh" id="refresh-btn" onclick="window.__sysRefresh && window.__sysRefresh()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="23 4 23 10 17 10"/>
+                    <path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/>
+                </svg>
+                Refresh
+            </button>
+        </div>
+    </div>
+    <div class="sys-grid sys-grid-4">
+        <div class="sys-stat">
+            <div class="sys-stat-label">Load 1m</div>
+            <div class="sys-stat-value" id="load-1m">--</div>
+        </div>
+        <div class="sys-stat">
+            <div class="sys-stat-label">Load 5m</div>
+            <div class="sys-stat-value" id="load-5m">--</div>
+        </div>
+        <div class="sys-stat">
+            <div class="sys-stat-label">Load 15m</div>
+            <div class="sys-stat-value" id="load-15m">--</div>
+        </div>
+        <div class="sys-stat">
+            <div class="sys-stat-label">Cores</div>
+            <div class="sys-stat-value" id="cpu-cores">--</div>
+        </div>
+    </div>
+</div>
+
+<!-- Memory -->
+<div class="page-card" style="margin-bottom: 20px;">
+    <h2>Memory</h2>
+    <div class="sys-grid sys-grid-4" style="margin-top: 16px;">
+        <div class="sys-stat">
+            <div class="sys-stat-label">Used</div>
+            <div class="sys-stat-value" id="mem-used">--</div>
+            <div class="sys-stat-sub" id="mem-pct-text">--</div>
+        </div>
+        <div class="sys-stat">
+            <div class="sys-stat-label">Available</div>
+            <div class="sys-stat-value" id="mem-available">--</div>
+        </div>
+        <div class="sys-stat">
+            <div class="sys-stat-label">Total</div>
+            <div class="sys-stat-value" id="mem-total">--</div>
+        </div>
+        <div class="sys-stat">
+            <div class="sys-stat-label">Swap Used</div>
+            <div class="sys-stat-value" id="swap-used">--</div>
+            <div class="sys-stat-sub" id="swap-detail">--</div>
+        </div>
+    </div>
+    <div class="sys-bar-wrap" style="margin-top: 16px;">
+        <div class="sys-bar-label">Memory Usage</div>
+        <div class="sys-bar">
+            <div class="sys-bar-fill" id="mem-bar" style="width: 0%;"></div>
+        </div>
+        <span class="sys-bar-pct" id="mem-bar-pct">0%</span>
+    </div>
+</div>
+
+<!-- Disk -->
+<div class="page-card">
+    <h2>Disk</h2>
+    <div class="dash-table-wrap" style="margin-top: 16px;">
+        <table class="dash-table" id="disk-table">
+            <thead>
+                <tr>
+                    <th>Filesystem</th>
+                    <th>Size</th>
+                    <th>Used</th>
+                    <th>Available</th>
+                    <th>Usage</th>
+                    <th>Mount</th>
+                </tr>
+            </thead>
+            <tbody id="disk-body">
+                <tr><td colspan="6" class="dash-table-empty">Loading...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/system_resources.js') }}"></script>
+{% endblock %}

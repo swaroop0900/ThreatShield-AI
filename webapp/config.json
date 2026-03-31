@@ -1,0 +1,31 @@
+{
+    "app": {
+        "name": "ThreatDetector",
+        "version": "1.0.0",
+        "host": "0.0.0.0",
+        "port": 8443,
+        "debug": false,
+        "secret_key_file": "webapp/.secret_key"
+    },
+    "auth": {
+        "allowed_users": ["root"],
+        "session_timeout_minutes": 30,
+        "max_login_attempts": 5,
+        "lockout_duration_minutes": 15
+    },
+    "theme": {
+        "primary_color": "#2c5282",
+        "secondary_color": "#718096",
+        "background_color": "#ffffff",
+        "sidebar_bg": "#1a202c",
+        "sidebar_hover": "#2d3748",
+        "sidebar_active": "#2c5282",
+        "text_primary": "#1a202c",
+        "text_secondary": "#718096",
+        "border_color": "#e2e8f0"
+    },
+    "paths": {
+        "project_root": "/opt/threatdetector",
+        "log_file": "logs/webapp.log"
+    }
+}

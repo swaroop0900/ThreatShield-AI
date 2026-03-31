@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}ThreatDetector - About{% endblock %}
+{% block page_title %}About{% endblock %}
+
+{% block content %}
+<div class="page-card">
+    <h2>About ThreatDetector</h2>
+    <div class="about-content">
+        <p>
+            ThreatDetector is a proof-of-concept network anomaly detection system
+            built on scikit-learn's Isolation Forest algorithm with real-time packet
+            capture via Scapy.
+        </p>
+
+        <h3>How It Works</h3>
+        <p>
+            The system operates in two phases: a training phase that captures normal
+            network traffic to build a baseline model, and a continuous detection phase
+            that scores live traffic against the trained model to identify anomalies.
+        </p>
+
+        <h3>Feature Extraction</h3>
+        <p>
+            Each packet is analyzed across 12 features including packet size, port
+            information, protocol type, TTL, TCP flags, and sliding-window behavioral
+            metrics such as packet rate, byte rate, and failed connection ratio.
+        </p>
+
+        <table class="info-table">
+            <tr><td>Version</td><td>1.0.0</td></tr>
+            <tr><td>Algorithm</td><td>Isolation Forest (scikit-learn)</td></tr>
+            <tr><td>Packet Capture</td><td>Scapy</td></tr>
+            <tr><td>Features</td><td>12-dimensional vector</td></tr>
+            <tr><td>Model Trees</td><td>100 estimators</td></tr>
+        </table>
+    </div>
+</div>
+{% endblock %}
